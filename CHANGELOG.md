@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Security: Pillow 13.0.0, msgpack 1.2.4 and Werkzeug 3.1.9 in the lock file.
+
 ## 0.1.1
 
 - The demo gif is no longer in the source distribution: 1.04 MB -> 14 kB. The README points at it by
